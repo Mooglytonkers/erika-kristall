@@ -13,11 +13,19 @@ This is an **independent digital recreation inspired by the historical typewrite
 
 | File | Format |
 | --- | --- |
-| `fonts/ErikaKristall-Regular.ttf` | TrueType, Erika Kristall Regular, version 1.000 |
+| `fonts/ErikaKristall-Regular.ttf` | TrueType, Erika Kristall Regular, version 1.001 |
+| `OFL.txt` | SIL Open Font License 1.1 |
+| `specimen.png` | Proof of the current character set |
 
 ## Character coverage
 
-Version 1.000 is an early release. It covers the space and the uppercase letters `A E H I L M N O T`. More characters, including C and Q, are planned.
+Version 1.001 covers the space and the uppercase letters `A C E H I L M N O Q T`.
+
+![Specimen of Erika Kristall Regular 1.001](specimen.png)
+
+## License
+
+Erika Kristall is licensed under the [SIL Open Font License, Version 1.1](OFL.txt). There is no Reserved Font Name.
 
 ## Installation
 
