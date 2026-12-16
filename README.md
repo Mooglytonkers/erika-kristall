@@ -7,21 +7,22 @@ This is an **independent digital recreation inspired by the historical typewrite
 ## Design
 
 - Geometric, monospaced construction with every glyph on a fixed-width advance, as on a typewriter
-- Circular round forms: O, C and Q are built on true circles
+- Rounds share one circle: the largest true circle that fits the 600-unit advance with 60-unit side bearings. Lowercase o is that circle. O, C, Q, D and U use the same circle as caps and extend the form to the cap height
+- Cap height 700, x-height 480, descenders to about −170, inside the 800 / −200 vertical metrics
 
 ## Files
 
 | File | Format |
 | --- | --- |
-| `fonts/ErikaKristall-Regular.ttf` | TrueType, Erika Kristall Regular, version 1.001 |
+| `fonts/ErikaKristall-Regular.ttf` | TrueType, Erika Kristall Regular, version 1.002 |
 | `OFL.txt` | SIL Open Font License 1.1 |
 | `specimen.png` | Proof of the current character set |
 
 ## Character coverage
 
-Version 1.001 covers the space and the uppercase letters `A C E H I L M N O Q T`.
+Version 1.002 covers the space and both cases, uppercase `A`–`Z` and lowercase `a`–`z`.
 
-![Specimen of Erika Kristall Regular 1.001](specimen.png)
+![Specimen of Erika Kristall Regular 1.002](specimen.png)
 
 ## License
 
